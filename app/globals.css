@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+h1, h2, h3 {
+  font-family: var(--font-eb-garamond), serif;
+}
+
+body {
+  font-family: var(--font-montserrat), sans-serif;
+  background-color: #fff8f4;
+  color: #2c2724;
+}
+
+.polaroid-frame {
+  background: white;
+  padding: 12px 12px 40px 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transform: rotate(-2deg);
+}
+
+.blob-bg {
+  position: absolute;
+  z-index: -1;
+  filter: blur(40px);
+  opacity: 0.3;
+  background: #a67b5b;
+  border-radius: 50%;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.will-animate {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.will-animate.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
