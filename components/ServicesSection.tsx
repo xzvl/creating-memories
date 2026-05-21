@@ -1,7 +1,7 @@
 export default function ServicesSection() {
   return (
     <section id="services" className="bg-surface-container-low py-24">
-      <div className="max-w-container-max mx-auto px-margin-desktop flex flex-col lg:flex-row gap-16 items-center">
+      <div className="max-w-container-max mx-auto lg:px-margin-desktop px-margin-mobile flex flex-col lg:flex-row gap-16 lg:items-center">
         <div className="lg:w-1/3">
           <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-primary">
             Services

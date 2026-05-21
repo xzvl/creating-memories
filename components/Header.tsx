@@ -55,7 +55,7 @@ export default function Header() {
           className="w-28 md:w-40 object-contain h-auto"
         />
 
-        <div className="hidden md:flex gap-8 items-center text-[11px] font-medium uppercase tracking-widest text-on-surface-variant">
+        <div className="hidden lg:flex gap-8 items-center text-[11px] font-medium uppercase tracking-widest text-on-surface-variant">
           {navLinks.map(({ href, label, id }) => (
             <Link
               key={href}
@@ -71,41 +71,44 @@ export default function Header() {
           ))}
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-3">
           <Link
             href="#contact"
             className="bg-primary text-white px-5 md:px-6 py-2.5 text-[11px] font-semibold uppercase tracking-widest hover:brightness-110 transition-all scale-95 active:scale-90 whitespace-nowrap"
           >
             Book a Session
           </Link>
-
-          <button
-            onClick={() => setMenuOpen((o) => !o)}
-            aria-label="Toggle menu"
-            className="md:hidden flex flex-col justify-center items-center w-9 h-9 gap-[5px]"
-          >
-            <span
-              className={`block w-5 h-px bg-on-surface transition-all duration-300 origin-center ${
-                menuOpen ? "translate-y-[6px] rotate-45" : ""
-              }`}
-            />
-            <span
-              className={`block w-5 h-px bg-on-surface transition-all duration-300 ${
-                menuOpen ? "opacity-0 scale-x-0" : ""
-              }`}
-            />
-            <span
-              className={`block w-5 h-px bg-on-surface transition-all duration-300 origin-center ${
-                menuOpen ? "-translate-y-[6px] -rotate-45" : ""
-              }`}
-            />
-          </button>
         </div>
+
+        <button
+          onClick={() => setMenuOpen((o) => !o)}
+          aria-label="Toggle menu"
+          aria-expanded={menuOpen}
+          aria-controls="tablet-navigation"
+          className="lg:hidden flex flex-col justify-center items-center w-9 h-9 gap-[5px]"
+        >
+          <span
+            className={`block w-5 h-px bg-on-surface transition-all duration-300 origin-center ${
+              menuOpen ? "translate-y-[6px] rotate-45" : ""
+            }`}
+          />
+          <span
+            className={`block w-5 h-px bg-on-surface transition-all duration-300 ${
+              menuOpen ? "opacity-0 scale-x-0" : ""
+            }`}
+          />
+          <span
+            className={`block w-5 h-px bg-on-surface transition-all duration-300 origin-center ${
+              menuOpen ? "-translate-y-[6px] -rotate-45" : ""
+            }`}
+          />
+        </button>
       </nav>
 
       <div
-        className={`md:hidden overflow-hidden bg-surface border-t border-outline-variant/10 transition-all duration-300 ease-in-out ${
-          menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+        id="tablet-navigation"
+        className={`lg:hidden overflow-hidden bg-surface border-t border-outline-variant/10 shadow-[0_18px_30px_-20px_rgba(0,0,0,0.35)] transition-all duration-300 ease-in-out ${
+          menuOpen ? "max-h-[32rem] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
         <div className="flex flex-col px-8 pb-8 pt-5 gap-5 text-[11px] font-medium uppercase tracking-widest">
@@ -123,6 +126,14 @@ export default function Header() {
               {label}
             </Link>
           ))}
+
+          <Link
+            href="#contact"
+            onClick={() => setMenuOpen(false)}
+            className="mt-2 bg-primary text-white px-5 py-3 text-[11px] font-semibold uppercase tracking-widest hover:brightness-110 transition-all w-full text-center"
+          >
+            Book a Session
+          </Link>
         </div>
       </div>
     </header>

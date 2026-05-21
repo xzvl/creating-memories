@@ -31,8 +31,8 @@ const images = [
 
 export default function PortfolioSection() {
   return (
-    <section id="portfolio" className="py-24 px-margin-desktop max-w-container-max mx-auto">
-      <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+    <section id="portfolio" className="py-24 lg:px-margin-desktop px-margin-mobile max-w-container-max mx-auto">
+      <div className="flex flex-col md:flex-row justify-between lg:items-end mb-12 gap-6">
         <div>
           <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-primary">
             Portfolio
@@ -43,7 +43,7 @@ export default function PortfolioSection() {
             <span className="text-primary italic">My Lens</span>
           </h2>
         </div>
-        <div className="max-w-xs text-right">
+        <div className="max-w-xs lg:text-right">
           <p className="text-xs text-on-surface-variant mb-6 leading-relaxed">
             A collection of moments, places, and people that inspire me every day.
           </p>

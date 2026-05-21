@@ -59,7 +59,7 @@ export default function TestimonialSection() {
       id="testimonial"
       className="bg-surface-container-low py-20 border-y border-outline-variant/10 text-center"
     >
-      <div className="max-w-2xl mx-auto px-margin-desktop">
+      <div className="max-w-2xl mx-auto lg:px-margin-desktop px-margin-mobile">
         <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-primary">
           Kind Words
         </span>

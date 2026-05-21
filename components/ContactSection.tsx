@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="bg-surface-container-low py-24 mb-24 px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+    <section id="contact" className="bg-surface-container-low py-24 mb-24 lg:px-margin-desktop px-margin-mobile max-w-container-max mx-auto overflow-hidden">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
         {/* Left: contact details */}
         <div className="space-y-12">

@@ -26,7 +26,7 @@ const config: Config = {
       },
       spacing: {
         "margin-desktop": "64px",
-        "margin-mobile": "64px",
+        "margin-mobile": "24px",
         gutter: "2rem",
       },
       borderRadius: {
